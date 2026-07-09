@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment Tracker — UWU Student Guide</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- nb-->
+  <nav>
+    <a href="index.html" class="nav-brand">UWU <span class="brand-accent">Guide</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="university.html">University</a></li>
+      <li><a href="assignment.html" class="active">Assignment</a></li>
+      <li><a href="events.html">Events &amp; Clubs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="university.html">University</a>
+    <a href="assignment.html" class="active">Assignment</a>
+    <a href="events.html">Events &amp; Clubs</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+  <main>
+
+  
+    <div class="page-hero">
+    
+      <h1 class="fade-up d1">Assignment <span class="accent">Tracker</span></h1>
+      <p class="fade-up d2">
+        Pick your assignment type, set your dates, and get a live countdown,
+        a progress ring, and a personal 5-step roadmap right away.
+      </p>
+    </div>
+
+    <!--form -->
+    <div class="section-narrow">
+
+      <div class="tracker-form fade-up">
+        <h3>Enter Your Assignment Details</h3>
+
+        <div id="error-msg"></div>
+
+        <div class="form-row">
+          <div class="form-group form-full">
+            <label for="assign-type">Assignment Type</label>
+            <select id="assign-type">
+              <option value="writing">Writing Assignment</option>
+              <option value="coding">Coding Assignment</option>
+              <option value="lab">Lab Report</option>
+              <option value="presentation">Presentation</option>
+              <option value="practical">Practical Assignment</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="start-date">Start Date</label>
+            <input type="date" id="start-date" />
+          </div>
+          <div class="form-group">
+            <label for="end-date">Deadline</label>
+            <input type="date" id="end-date" />
+          </div>
+        </div>
+
+        <button id="track-btn" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">
+          Track My Assignment
+        </button>
+      </div>
+
+      
+      <div id="tracker-result">
+        <div class="result-top">
+
+          
+          <div class="ring-wrap">
+            <svg class="ring-svg" width="140" height="140" viewBox="0 0 140 140">
+              <circle class="ring-bg"       cx="70" cy="70" r="54"/>
+            
+              <circle class="ring-progress" id="ring-progress" cx="70" cy="70" r="54"/>
+             
+              <text id="ring-pct" class="ring-pct" x="70" y="66">0%</text>
+              
+              <text class="ring-lbl" x="70" y="82">time elapsed</text>
+            </svg>
+
+            
+            <div class="days-row" style="justify-content:center; margin-top:0.5rem;">
+              <span>Total: <b id="total-days">--</b> days</span>
+              <span>Done: <b id="elapsed-days">--</b> days</span>
+            </div>
+          </div>
+
+          
+          <div class="countdown-box">
+            <p class="cd-title">Time Remaining Until Deadline</p>
+            <div class="cd-units">
+              <div class="cd-unit">
+                <div class="cd-num" id="cd-days">0</div>
+                <div class="cd-label">Days</div>
+              </div>
+              <div class="cd-unit" style="align-self:center; color:var(--text-muted); font-size:1.5rem; padding-bottom:1rem;">:</div>
+              <div class="cd-unit">
+                <div class="cd-num" id="cd-hours">00</div>
+                <div class="cd-label">Hours</div>
+              </div>
+              <div class="cd-unit" style="align-self:center; color:var(--text-muted); font-size:1.5rem; padding-bottom:1rem;">:</div>
+              <div class="cd-unit">
+                <div class="cd-num" id="cd-mins">00</div>
+                <div class="cd-label">Mins</div>
+              </div>
+              <div class="cd-unit" style="align-self:center; color:var(--text-muted); font-size:1.5rem; padding-bottom:1rem;">:</div>
+              <div class="cd-unit">
+                <div class="cd-num" id="cd-secs">00</div>
+                <div class="cd-label">Secs</div>
+              </div>
+            </div>
+            
+            <div id="status-pill" class="status-pill">Calculating...</div>
+          </div>
+
+        </div>
+      </div>
+
+     
+      <div id="roadmap-section">
+        <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); padding:1.75rem; margin-top:1rem;">
+          <h3 class="roadmap-title">Your 5-Step Roadmap</h3>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1.5rem;">
+            Your deadline is split into 5 equal stages. The current stage is highlighted.
+          </p>
+          
+          <div class="roadmap-list" id="roadmap-steps"></div>
+        </div>
+      </div>
+
+    </div>
+
+   
+    <section class="section" style="padding-top: 0;">
+      <div class="divider fade-up"></div>
+      <h2 class="section-title fade-up">Assignment <span class="accent">Types</span></h2>
+      <p class="section-sub fade-up">Each type needs a slightly different approach</p>
+
+      <div class="card-grid">
+        <div class="card fade-up d1">
+          <div class="card-icon">&#9997;</div>
+          <h3>Writing Assignment</h3>
+          <p>Essays, reports, and research papers. Research well, create an outline, write a draft, then review. References matter a lot.</p>
+        </div>
+        <div class="card fade-up d2">
+          <div class="card-icon">&#128187;</div>
+          <h3>Coding Assignment</h3>
+          <p>Programs and algorithms. Plan before you code. Write test cases. Good comments often earn you bonus marks.</p>
+        </div>
+        <div class="card fade-up d3">
+          <div class="card-icon">&#128300;</div>
+          <h3>Lab Report</h3>
+          <p>Document your experiment results accurately. Use tables and graphs to present data clearly.</p>
+        </div>
+        <div class="card fade-up d1">
+          <div class="card-icon">&#127908;</div>
+          <h3>Presentation</h3>
+          <p>Keep slides simple. Practise speaking out loud at least three times. Time yourself so you do not run over.</p>
+        </div>
+        <div class="card fade-up d2">
+          <div class="card-icon">&#9881;</div>
+          <h3>Practical Assignment</h3>
+          <p>Hands-on work. Take notes and photos as you go. Document problems and how you solved them.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-brand">UWU <span>Student Guide</span></p>
+    <p>Uva Wellassa University &mdash; Badulla, Sri Lanka</p>
+  </footer>
+
+  
+  <script src="js/main.js"></script>
+  <script src="js/assignment.js"></script>
+
+</body>
+</html>

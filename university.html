@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University — UWU Student Guide</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+ 
+    .map-img-wrap {
+      max-width: 920px;
+      margin: 0 auto 3rem;
+      padding: 0 2rem;
+    }
+    .map-img-box {
+      background: #0a1628;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .map-img-header {
+      padding: 0.75rem 1.25rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.82rem;
+      color: #8892b0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    /* The campus map image — replace src with your actual campus photo */
+    .campus-map-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      /* Smooth appearance animation */
+      animation: mapFadeIn 0.8s ease;
+    }
+    @keyframes mapFadeIn {
+      from { opacity: 0; transform: scale(1.01); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    .map-caption {
+      padding: 0.6rem 1.25rem;
+      font-size: 0.78rem;
+      color: #4a5568;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+
+  <!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+  <!-- nav -->
+  <nav>
+    <a href="index.html" class="nav-brand">UWU <span class="brand-accent">Guide</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="university.html" class="active">University</a></li>
+      <li><a href="assignment.html">Assignment</a></li>
+      <li><a href="events.html">Events &amp; Clubs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="university.html" class="active">University</a>
+    <a href="assignment.html">Assignment</a>
+    <a href="events.html">Events &amp; Clubs</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+
+  <main>
+
+   
+
+
+
+    <div class="page-hero">
+      
+      <h1 class="fade-up d1">Uva Wellassa <span class="accent">University</span></h1>
+      <p class="fade-up d2">
+        Learn about the key buildings on campus so you can find your way
+        around from your very first day.
+      </p>
+    </div>
+
+
+    <div class="map-img-wrap fade-up">
+      <div class="map-img-box">
+
+        <div class="map-img-header">
+          &#128205;&nbsp; Uva Wellassa University &mdash; Campus Map
+          <span style="margin-left:auto; color:#4a5568; font-size:0.75rem;">
+            
+          </span>
+        </div>
+
+  
+        <img
+          class="campus-map-img"
+          src="images/map.jpg"
+          alt="Uva Wellassa University Campus Map"
+        />
+
+        <p class="map-caption">
+          Uva Wellassa University Campus &mdash; Passara Road, Badulla, Sri Lanka
+        </p>
+
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="divider fade-up"></div>
+      <h2 class="section-title fade-up"><span class="accent">Buildings</span></h2>
+      <p class="section-sub fade-up">
+        What each building is for, and what you will find there
+      </p>
+
+      <div class="buildings-grid">
+
+        
+        <div class="bld-card fade-up d1">
+          <div class="bld-icon">&#127963;</div>
+          <div class="bld-name">Administration Building</div>
+          <div class="bld-type">Administrative Hub</div>
+          <p class="bld-desc">
+            This is where all official university work happens. Student enrollment,
+            the registrar, examination unit, and faculty offices are all here.
+            Come here for documents, transcripts, and student ID cards.
+          </p>
+        </div>
+
+        <!-- 2. LH 1 -->
+        <div class="bld-card fade-up d2">
+          <div class="bld-icon">&#128218;</div>
+          <div class="bld-name">Technology Lecture Hall</div>
+          <div class="bld-type">Main Auditorium Hall</div>
+          <p class="bld-desc">
+              This building is mainly for technology students, but students from other departments can also come and study here. Inside, there are two large lecture halls, and each can hold up to 100 people. The building also has several labs, including the Engineering Technology Lab, Bio Systems Technology Lab, and CAD/CAM Lab. Additionally, there is a large auditorium that can accommodate up to 400 students.
+          </p>
+        </div>
+
+        <!-- 3. LH 2 -->
+        <div class="bld-card fade-up d3">
+          <div class="bld-icon">&#128214;</div>
+          <div class="bld-name">Block C</div>
+          <div class="bld-type">Mid-size Lecture Hall</div>
+          <p class="bld-desc">
+           C Block has two floors. The MCL lab is located on the ground floor, which is used for students' practical work and some exams. On the first floor, there is the MLT lecture hall, which can hold up to 250 students. Generally, this block is used by students from all departments.
+          </p>
+        </div>
+
+        <!-- 4. LH 3 -->
+        <div class="bld-card fade-up d1">
+          <div class="bld-icon">&#128300;</div>
+          <div class="bld-name">Block E</div>
+          <div class="bld-type">Science Lecture Hall</div>
+          <p class="bld-desc">
+            Designed for science and technology courses. Has a smart board and
+            is located next to the labs. Also used for science experiment demos.
+          </p>
+        </div>
+
+        <!-- 5. LH 4 -->
+        <div class="bld-card fade-up d2">
+          <div class="bld-icon">&#128187;</div>
+          <div class="bld-name">Block F</div>
+          <div class="bld-type">IT and Technology Hall</div>
+          <p class="bld-desc">
+            Used for IT, computing, and engineering lectures. Has high-speed
+            internet, dual projectors, and computer-integrated seating.
+          </p>
+        </div>
+
+        <!-- 6. LH 5 -->
+        <div class="bld-card fade-up d3">
+          <div class="bld-icon">&#128483;</div>
+          <div class="bld-name">Block G</div>
+          <div class="bld-type">Seminar and Discussion Hall</div>
+          <p class="bld-desc">
+            A smaller hall ideal for seminars, group discussions, and tutorials.
+            The circular seating layout encourages everyone to take part.
+          </p>
+        </div>
+
+        <!-- 7. Canteen 1 -->
+        <div class="bld-card fade-up d1">
+          <div class="bld-icon">&#127869;</div>
+          <div class="bld-name">Main Canteen</div>
+          <div class="bld-type">Main Student Cafeteria</div>
+          <p class="bld-desc">
+            The main canteen on campus. Serves hot meals, rice packets, kottu,
+            and short eats at student-friendly prices. Open from 7:00 AM to 6:00 PM.
+          </p>
+        </div>
+
+        <!-- 8. Canteen 2 -->
+        <div class="bld-card fade-up d2">
+          <div class="bld-icon">&#9749;</div>
+          <div class="bld-name">Gallary Canteen</div>
+          <div class="bld-type">Snack Bar and Beverages</div>
+          <p class="bld-desc">
+            Quick snacks, tea, coffee, and juice. A perfect spot between classes.
+            You can also grab takeaway and head straight to your lecture.
+          </p>
+        </div>
+
+        <!-- 9. Canteen 3 -->
+        <div class="bld-card fade-up d3">
+          <div class="bld-icon">&#127858;</div>
+          <div class="bld-name">G Canteen</div>
+          <div class="bld-type">Variety Food Corner</div>
+          <p class="bld-desc">
+            Offers Sri Lankan, Chinese, and Indian food options. Gets busy at lunch,
+            so arrive early. Special items are available on weekends.
+          </p>
+        </div>
+
+        <!-- 10. Student Union -->
+        <div class="bld-card fade-up d1" style="grid-column: 1 / -1; max-width: 480px;">
+          <div class="bld-icon">&#127979;</div>
+          <div class="bld-name">Student Union Building</div>
+          <div class="bld-type">Student Activities Hub</div>
+          <p class="bld-desc">
+            The heart of student life. You will find the student government office,
+            club meeting rooms, a recreation area, and notice boards here.
+            Register a club, plan an event, or just hang out between classes.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-brand">UWU <span>Student Guide</span></p>
+    <p>Uva Wellassa University &mdash; Badulla, Sri Lanka</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

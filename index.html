@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UWU Student Guide</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+
+
+    .hero-split {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3.5rem 2rem 2rem;
+      min-height: calc(100vh - 64px);
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    
+    .hero-slider {
+      flex: 1.1;
+      min-width: 0;
+    }
+
+    
+    .slider-wrap {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: #0a1628;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+    }
+    .slider-track {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;   
+    }
+
+  
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .slide.active {
+      opacity: 1;
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(5, 8, 22, 0.7);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: #ffffff;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: 0.25s ease;
+      z-index: 10;
+    }
+    .slider-btn:hover {
+      background: #4f8ef7;
+      border-color: #4f8ef7;
+    }
+    .slider-prev { left: 12px; }
+    .slider-next { right: 12px; }
+
+    .slider-progress-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 3px;
+      background: #4f8ef7;
+      width: 0%;
+      z-index: 5;
+      border-radius: 0 2px 0 0;
+    }
+
+
+
+
+
+
+
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 0 4px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      cursor: pointer;
+      transition: 0.25s ease;
+      border: none;
+    }
+    .dot.active {
+      background: #4f8ef7;
+      width: 22px;
+      border-radius: 4px;
+    }
+
+
+    .home-cards {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 2rem 4rem;
+    }
+
+   
+
+
+
+    @media (max-width: 860px) {
+      .hero-split {
+        flex-direction: column;
+        padding: 2.5rem 1rem 1.5rem;
+        min-height: auto;
+        gap: 2rem;
+      }
+      .hero-text { text-align: center; }
+      .hero-text .hero-badge { justify-content: center; }
+      .hero-text .hero-buttons { justify-content: center; }
+      .hero-slider { width: 100%; }
+      .home-cards  { padding: 0 1rem 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+  <!-- ==Navbar== -->
+  <nav>
+    <a href="index.html" class="nav-brand">UWU <span class="brand-accent">Guide</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="university.html">University</a></li>
+      <li><a href="assignment.html">Assignment</a></li>
+      <li><a href="events.html">Events &amp; Clubs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="university.html">University</a>
+    <a href="assignment.html">Assignment</a>
+    <a href="events.html">Events &amp; Clubs</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+  </div>
+
+
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+  
+
+ <!--===========================================================================================================================================
+==============================================================================================================================================-->
+<!--hero section-->
+<main>
+
+    <section class="hero-split">
+
+      <div class="hero-text">
+
+        <div class="hero-badge fade-up">&#127891; Uva Wellassa University</div>
+
+        <h1 class="hero-title fade-up d1">
+          Your Complete<br>
+          Guide to <span class="accent">UWU</span><br>
+          Campus Life
+        </h1>
+
+        <p class="hero-desc fade-up d2">
+          A support system built for new students.
+          Explore the campus, track your assignments,
+          and discover clubs &mdash; all in one place.
+        </p>
+
+        <div class="hero-buttons fade-up d3">
+          <a href="university.html" class="btn btn-primary btn-lg">Explore Campus</a>
+          <a href="assignment.html" class="btn btn-outline btn-lg">Assignment Tracker</a>
+        </div>
+
+      </div>
+
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+<!--image slider-->
+      <div class="hero-slider fade-up d2">
+        <div class="slider-wrap">
+          <div class="slider-track">
+            <img class="slide active" src="images/slide1.jpg" alt="Welcome to UWU" />
+            <img class="slide"        src="images/slide2.jpg" alt="Explore the Campus" />
+            <img class="slide"        src="images/slide3.jpg" alt="Track Your Assignments" />
+            <img class="slide"        src="images/slide4.jpg" alt="Join Clubs and Events" />
+            <img class="slide"        src="images/slide5.jpg" alt="Your Journey Starts Here" />
+
+            
+            <button class="slider-btn slider-prev" id="prevBtn" aria-label="Previous slide">&#8592;</button><!--buttons for the slider -->
+            <button class="slider-btn slider-next" id="nextBtn" aria-label="Next slide">&#8594;</button>
+
+            
+            <div class="slider-progress-bar" id="progressBar"></div>
+
+          </div>
+
+           
+          <div class="slider-dots">
+            <button class="dot active" aria-label="Slide 1"></button>
+            <button class="dot"        aria-label="Slide 2"></button>
+            <button class="dot"        aria-label="Slide 3"></button>
+            <button class="dot"        aria-label="Slide 4"></button>
+            <button class="dot"        aria-label="Slide 5"></button>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+
+    <!--small box coding-->
+    <div class="home-cards">
+      <div class="card-grid">
+
+        <a href="university.html" class="card fade-up d1">
+          <div class="card-icon">&#127963;</div>
+          <h3>University Campus</h3>
+          <p>Find every building on campus &mdash; lecture halls, canteens, admin office, and the student union.</p>
+          <span class="card-link">Explore &rarr;</span>
+        </a>
+
+        <a href="assignment.html" class="card fade-up d2">
+          <div class="card-icon">&#128203;</div>
+          <h3>Smart Assignment Tracker</h3>
+          <p>Set your deadline and get a live countdown, progress ring, and a 5-step roadmap instantly.</p>
+          <span class="card-link">Start Tracking &rarr;</span>
+        </a>
+
+        <a href="events.html" class="card fade-up d3">
+          <div class="card-icon">&#127917;</div>
+          <h3>Events &amp; Clubs</h3>
+          <p>Discover 10 active clubs at UWU. Find your interest and make the most of university life.</p>
+          <span class="card-link">Discover &rarr;</span>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+
+
+  <!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+  <!-- footer section -->
+  <footer>
+    <p class="footer-brand">UWU <span>Student Guide</span></p>
+    <p>Uva Wellassa University &mdash; Badulla, Sri Lanka</p>
+  </footer>
+
+
+<!--===========================================================================================================================================
+==============================================================================================================================================-->
+
+
+
+
+
+  <script src="js/main.js"></script>
+
+
+  <script>
+    
+    var slides   = document.querySelectorAll('.slide');
+    var dots     = document.querySelectorAll('.dot');
+    var progress = document.getElementById('progressBar');
+    var current  = 0;
+    var INTERVAL = 4000;
+    var autoTimer     = null;
+    var animFrame     = null;
+    var progressStart = null;
+    function goToSlide(index) {
+      slides[current].classList.remove('active');
+      dots[current].classList.remove('active');
+      current = (index + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      dots[current].classList.add('active');
+      resetProgress();
+    }
+    function changeSlide(direction) {
+      goToSlide(current + direction);
+      clearInterval(autoTimer);
+      startAutoPlay();
+    }
+
+    function resetProgress() {
+      if (animFrame) cancelAnimationFrame(animFrame);
+      progressStart = null;
+      progress.style.width = '0%';
+
+      function step(timestamp) {
+        if (!progressStart) progressStart = timestamp;
+        var elapsed = timestamp - progressStart;
+        var pct     = Math.min(100, (elapsed / INTERVAL) * 100);
+        progress.style.width = pct + '%';
+        if (pct < 100) {
+          animFrame = requestAnimationFrame(step);
+        }
+      }
+      animFrame = requestAnimationFrame(step);
+    }
+
+    function startAutoPlay() {
+      clearInterval(autoTimer);
+      resetProgress();
+      autoTimer = setInterval(function () {
+        goToSlide(current + 1);
+      }, INTERVAL);
+    }
+
+
+    document.getElementById('prevBtn').addEventListener('click', function () {
+      changeSlide(-1);
+    });
+    document.getElementById('nextBtn').addEventListener('click', function () {
+      changeSlide(+1);
+    });
+
+    dots.forEach(function (dot, index) {
+      dot.addEventListener('click', function () {
+        goToSlide(index);
+        clearInterval(autoTimer);
+        startAutoPlay();
+      });
+    });
+
+    var sliderWrap = document.querySelector('.slider-wrap');
+    sliderWrap.addEventListener('mouseenter', function () {
+      clearInterval(autoTimer);
+      if (animFrame) cancelAnimationFrame(animFrame);
+    });
+    sliderWrap.addEventListener('mouseleave', function () {
+      startAutoPlay();
+    });
+
+    startAutoPlay();
+  </script>
+
+</body>
+</html>
